@@ -1,5 +1,5 @@
 # LLM / SLM as a Judge
-
+![alt text](assets/image.png)
 This repository is a research writeup plus two working proof-of-concept
 implementations of "LLM-as-a-Judge" -- the practice of using a language
 model to evaluate, score, gate, or rewrite the output of another model or
